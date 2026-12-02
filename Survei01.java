@@ -13,14 +13,14 @@ public class Survei01 {
             }
         }
 
-        System.out.println("\n=== Rata-rata Setiap Responden ===");
-        for (int i = 0; i < 10; i++) {
+        System.out.println("\n=== Rata-rata Setiap Pertanyaan ===");
+        for (int j = 0; j < 6; j++) {
             double total = 0;
-            for (int j = 0; j < 6; j++) {
+            for (int i = 0; i < 10; i++) {
                 total += survei[i][j];
             }
-            double rata = total / 6;
-            System.out.println("Rata-rata responden ke-" + (i + 1) + ": " + rata);
+            double rata = total / 10;
+            System.out.println("Rata-rata pertanyaan ke-" + (j + 1) + ": " + rata);
         }
     }
 }
