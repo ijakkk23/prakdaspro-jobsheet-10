@@ -12,5 +12,15 @@ public class Survei01 {
                 survei[i][j] = sc.nextInt();
             }
         }
+
+        System.out.println("\n=== Rata-rata Setiap Responden ===");
+        for (int i = 0; i < 10; i++) {
+            double total = 0;
+            for (int j = 0; j < 6; j++) {
+                total += survei[i][j];
+            }
+            double rata = total / 6;
+            System.out.println("Rata-rata responden ke-" + (i + 1) + ": " + rata);
+        }
     }
 }
